@@ -12,9 +12,5 @@
 | 6 | Сервисы, многопоточность и асинхронность | [Lab6](Lab6) |
 | 7 | Работа с аппаратным обеспечением (вибрация, камера) | [Lab7](Lab7) |
 
-Каждая лабораторная — отдельный проект Android Studio (Kotlin, minSdk 24, targetSdk 37).
-Код находится в `LabN/app/src/main/java/com/example/app/`, макеты — в `LabN/app/src/main/res/layout/`.
-
 Отчёты по каждой работе (Word) — в папке [Отчёты](Отчёты).
 
-Сборка: открыть папку `LabN` в Android Studio или выполнить в ней `gradlew assembleDebug`.
