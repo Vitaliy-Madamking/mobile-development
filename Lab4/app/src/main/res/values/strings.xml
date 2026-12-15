@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">ЛР4</string>
+    <string name="welcome_title">Приветствие</string>
+    <string name="sign_in">Вход</string>
+    <string name="sign_up">Регистрация</string>
+    <string name="exit">Выход</string>
+    <string name="login">Логин</string>
+    <string name="password">Пароль</string>
+    <string name="fio">ФИО</string>
+    <string name="birth">Дата рождения (дд.мм.гггг)</string>
+    <string name="gender">Пол:</string>
+    <string name="male">М</string>
+    <string name="female">Ж</string>
+    <string name="avatar_hint">Нажмите на аватар, чтобы сменить</string>
+    <string name="do_register">Зарегистрироваться</string>
+    <string name="menu_title">Меню</string>
+    <string name="start">Старт</string>
+    <string name="profile">Профиль</string>
+    <string name="settings">Настройки</string>
+    <string name="report">Сообщить о проблеме</string>
+    <string name="users">Список пользователей</string>
+    <string name="night_mode">Ночной стиль</string>
+    <string name="back">Назад</string>
+    <string name="add">Добавить</string>
+    <string name="no_profile">Нет данных. Сначала зарегистрируйтесь.</string>
+    <string name="profile_text">Логин: %1$s\nФИО: %2$s\nДата рождения: %3$s\nПол: %4$s</string>
+    <string name="user_n">Пользователь %d</string>
+</resources>

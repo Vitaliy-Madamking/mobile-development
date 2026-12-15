@@ -1,0 +1,18 @@
+package com.example.app
+
+import android.os.Bundle
+import android.widget.Switch
+
+class SettingsActivity : BaseActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContentView(R.layout.activity_settings)
+
+        val swNight = findViewById<Switch>(R.id.swNight)
+        swNight.isChecked = AppSettings.night
+        swNight.setOnCheckedChangeListener { _, checked ->
+            AppSettings.night = checked
+            recreate() // перерисовать окно в новом стиле
+        }
+    }
+}

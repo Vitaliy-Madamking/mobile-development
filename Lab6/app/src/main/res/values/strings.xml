@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">ЛР6</string>
+
+    <!-- Приветствие -->
+    <string name="welcome_title">Приветствие</string>
+    <string name="logo">Логотип</string>
+    <string name="sign_in">Вход</string>
+    <string name="sign_up">Регистрация</string>
+    <string name="exit">Выход</string>
+
+    <!-- Регистрация -->
+    <string name="register_title">Регистрация</string>
+    <string name="login">Логин</string>
+    <string name="password">Пароль</string>
+    <string name="fio">ФИО</string>
+    <string name="birth">Дата рождения</string>
+    <string name="gender">Пол:</string>
+    <string name="male">М</string>
+    <string name="female">Ж</string>
+    <string name="choose_avatar">Выбрать аватар</string>
+    <string name="do_register">Зарегистрироваться</string>
+    <string name="registered">Пользователь зарегистрирован</string>
+
+    <!-- Меню -->
+    <string name="menu_title">Меню</string>
+    <string name="start">Старт</string>
+    <string name="profile">Профиль</string>
+    <string name="settings">Настройки</string>
+    <string name="report">Сообщить о проблеме</string>
+    <string name="start_toast">Игра появится позже</string>
+    <string name="report_subject">Проблема в приложении</string>
+    <string name="support_email">support@example.com</string>
+    <string name="support_phone">tel:+70000000000</string>
+
+    <!-- Настройки -->
+    <string name="night_mode">Ночной стиль</string>
+
+    <!-- Профиль -->
+    <string name="profile_text">Логин: %1$s\nФИО: %2$s\nДата рождения: %3$s\nПол: %4$s</string>
+
+    <!-- ЛР5 -->
+    <string name="admin_title">Администрирование</string>
+    <string name="make_admin">Сделать администратором</string>
+    <string name="made_admin">Пользователь теперь администратор</string>
+    <string name="wrong_login">Неверный логин или пароль</string>
+    <string name="empty_fields">Заполните логин и пароль</string>
+    <string name="login_taken">Такой логин уже занят</string>
+    <string name="first_admin">Вы первый пользователь — вы администратор</string>
+    <string name="admin_yes">Администратор: да</string>
+    <string name="admin_no">Администратор: нет</string>
+    <string name="admin_mark">%1$s (%2$s) ★ админ</string>
+    <string name="user_item">%1$s (%2$s)</string>
+
+    <!-- ЛР6 -->
+    <string name="db_delay">Имитация задержки БД (2 с)</string>
+
+    <!-- Список -->
+    <string name="add">Добавить</string>
+</resources>

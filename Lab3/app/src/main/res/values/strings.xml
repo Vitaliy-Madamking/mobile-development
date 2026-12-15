@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">ЛР3</string>
+    <string name="hello">Hello!</string>
+    <string name="press">Нажми!</string>
+    <string name="pressed">НАЖАТО!</string>
+
+    <string name="register_title">Регистрация</string>
+    <string name="login">Логин</string>
+    <string name="password">Пароль</string>
+    <string name="fio">ФИО</string>
+    <string name="birth">Дата рождения</string>
+    <string name="gender">Пол:</string>
+    <string name="male">М</string>
+    <string name="female">Ж</string>
+    <string name="choose_avatar">Выбрать аватар</string>
+    <string name="do_register">Зарегистрироваться</string>
+
+    <string name="add">Добавить</string>
+    <string name="user_n">Пользователь %d</string>
+</resources>

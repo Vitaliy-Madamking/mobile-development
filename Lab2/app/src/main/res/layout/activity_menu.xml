@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:fitsSystemWindows="true"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:layout_margin="32dp">
+
+    <Button android:id="@+id/btnStart" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/start" />
+    <Button android:id="@+id/btnProfile" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/profile" />
+    <Button android:id="@+id/btnSettings" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/settings" />
+    <Button android:id="@+id/btnReport" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/report" />
+    <Button android:id="@+id/btnExit" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/exit" />
+</LinearLayout>
